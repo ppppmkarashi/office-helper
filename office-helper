@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>事務作業何でも屋さん</title>
+  <style>
+    body {
+      background-color: #e6f5e6; /* パステルグリーン */
+      font-family: 'Noto Sans JP', sans-serif;
+      color: #333;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #b2d8b2;
+      padding: 20px;
+      text-align: center;
+    }
+    h1 {
+      margin: 0;
+      font-size: 2em;
+    }
+    section {
+      padding: 20px;
+    }
+    .service {
+      background-color: #ffffff;
+      border-radius: 10px;
+      padding: 15px;
+      margin-bottom: 15px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>事務作業何でも屋さん</h1>
+    <p>あなたの“ちょっと困った”を、すぐにお手伝いします</p>
+  </header>
+  <section>
+    <div class="service">
+      <h2>🖥️ データ入力・集計</h2>
+      <p>ExcelやGoogleスプレッドシートでの作業を代行します。</p>
+    </div>
+    <div class="service">
+      <h2>📄 書類作成</h2>
+      <p>WordやPDFの資料作成、整形もお任せください。</p>
+    </div>
+    <div class="service">
+      <h2>📧 メール対応・スケジュール管理</h2>
+      <p>日々の事務作業を丁寧にサポートします。</p>
+    </div>
+  </section>
+</body>
+</html>
